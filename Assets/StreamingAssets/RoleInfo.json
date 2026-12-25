@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "res": "Role/1",
+    "atk": 10,
+    "tips": "最帅的男人",
+    "lockMoney": 0,
+    "type": 1,
+    "hitEff": "Eff/1"
+  },
+  {
+    "id": 2,
+    "res": "Role/2",
+    "atk": 2,
+    "tips": "最勇猛的男人",
+    "lockMoney": 0,
+    "type": 2,
+    "hitEff": "Eff/1"
+  },
+  {
+    "id": 3,
+    "res": "Role/3",
+    "atk": 3,
+    "tips": "最英俊的男人",
+    "lockMoney": 300,
+    "type": 2,
+    "hitEff": "Eff/1"
+  },
+  {
+    "id": 4,
+    "res": "Role/4",
+    "atk": 4,
+    "tips": "最潇洒的男人",
+    "lockMoney": 500,
+    "type": 3,
+    "hitEff": "Eff/1"
+  }
+]
